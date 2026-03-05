@@ -26,11 +26,3 @@ final class ToDoItem {
         self.createdAt = createdAt
     }
 }
-
-// MARK: - Protocol (Dependency Inversion)
-protocol ToDoRepositoryProtocol {
-    func fetchAll() throws -> [ToDoItem]
-    func add(_ item: ToDoItem) throws
-    func update(_ item: ToDoItem) throws
-    func delete(_ item: ToDoItem) throws
-}
